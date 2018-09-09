@@ -1,5 +1,5 @@
 Wooble Implementation
-======================
+----------------------
 
 Function definition and execution
 ----------------------------------
