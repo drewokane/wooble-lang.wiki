@@ -40,3 +40,5 @@ WIP/Wishlist Features
 * Expanded set of data structures such as: lists, sets, dictionaries, etc
 
 * `if`/`else`/`while` logic
+
+* Exception handling (perhaps with a custom error)
