@@ -16,3 +16,5 @@ Quirks/Features
 * Wooble doesn't really have a concept of variable scope. Every variable and function is, essentially, globally accessible. Not a bug, not a feature...a beature!
 
 * All numbers are floats! No more haggling over whether you can divide an int by a float and what results! Simplicity! Floating point errors! Fun!
+
+* Wooble doesn't really support recursion. There goes writing things in a functional paradigm...
